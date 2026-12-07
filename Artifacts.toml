@@ -1,386 +1,386 @@
 [[Clang]]
 arch = "aarch64"
-git-tree-sha1 = "d6211a60847b56481d032ec36d0b60dfb796f838"
-llvm_version = "23"
+git-tree-sha1 = "7ef10a0d52e191950d5e6af79883a1ffe6bd06fc"
+llvm_version = "20"
 os = "macos"
 
     [[Clang.download]]
-    sha256 = "dc9bceb60fd35bd3b4ea924e689d437c2019bd3083ce9daf946a83dff3ff4c24"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.aarch64-apple-darwin-llvm_version+23.tar.gz"
+    sha256 = "1b407fea09bd095237ebc2b3745993df6a19164303738b72d60c77df394aa6c5"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.aarch64-apple-darwin-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a401a6a3e22dc8d74d6e632996a77ac91d88b68d"
+git-tree-sha1 = "dea91fd1af73d9a4b9b0321f2405e079291cea14"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "929cf377767221857051db15a352900227736527303799d86d0f53f99dd29be0"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "9e23dea4196fd14750e1b8ddda97970be3f43d0b7a7d2bf9b302e49c35a99ff9"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.aarch64-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2d324e3be2e0a72b4ca916c67f36156bbb40a44f"
+git-tree-sha1 = "ab5aa05adeaae5f8c6214ff9b6e03a1cde982920"
 libc = "musl"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "d6f7e838fb450a032fca9c5feb360f4b79e2460495ade0d8cad6b2b455735342"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    sha256 = "1581bc51400373665300495f5d050aac65a1b0ac4f511f2d91db794725240a88"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.aarch64-linux-musl-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "aarch64"
-git-tree-sha1 = "38f071c4eb14527b7a60b3cb21e5a8fa497af4f2"
-llvm_version = "23"
+git-tree-sha1 = "bbdf9a3acfd65e3fc0d9f771db26631ef3759993"
+llvm_version = "20"
 os = "freebsd"
 
     [[Clang.download]]
-    sha256 = "b2ca6faa0caa3f045ddda3f517af83925448ee6d3d3b3bdca6ef991c0e3f5b03"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.tar.gz"
+    sha256 = "e8b467f646a330cbd83618d5bbdb2afdc94b5ca40a9cd993530a5e8d0fcdf89b"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.aarch64-unknown-freebsd-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ef272528e27b4ef7b2ee95c37c07ee07310eb30b"
+git-tree-sha1 = "2ebbc9d59fe7bd7b15131fd22276078a6b7f1584"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "faa977337429975c8425a02d30360cab1027006355c234ea023b320983372b5f"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "0c0c8b5697bae4174a5b99a67a6bef3a2d765ced0ab6756363e3b3d3ab530182"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.armv6l-linux-gnueabihf-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "458fb025b45d1c717ba60be95418a3f3aecb65db"
+git-tree-sha1 = "8ac5318a58767b0d591591988754a14e5748a746"
 libc = "musl"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "e4980e33327f238f995e2dc1ebdc99abcfb26fa515dc87bca5a841cf0829c6e6"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "5f00201032b3ad4754d5022a99affec8a346d576dc695e8883d6f068c69d427b"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.armv6l-linux-musleabihf-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "702778184388f3393043c448ec0ac6f9949e707b"
+git-tree-sha1 = "ab279e2ded252334322e177c67b7bdc810982a1d"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "10f7362c0d62f2210ec6073a6d596dade3fc5eab7c35ff3cf6d457ab2fc85dc5"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "52a4d0a3e44ed538a7200f0bde9f8677d2928c9d632a28b1ae98932f0a254f11"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.armv7l-linux-gnueabihf-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "be96c6edad9dd753b86ef1888f9221e23ab26c2a"
+git-tree-sha1 = "4a68d368f4c695f7e4faf0dfe609b9282c2357db"
 libc = "musl"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "3f7e4d78392c1af9dc6e8d226f20e68fb859bf78a745508c139a63163b9e059c"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "3d0dee1fc100c7d6dcbd153b67245220f5e1181ccd8a8b7196720fedc60399ea"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.armv7l-linux-musleabihf-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2440c246e421710b16a9a735626c9c36352d2409"
+git-tree-sha1 = "7338ed00443ada8df365dc7bafcbb62a8c59c946"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "c333e9c4b34e693eb99768d7f6231ef9a17c6725856c68205325c5c8ccbc626e"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "ef8ff7f1ad1ab3478875ebb76dc4f536ff3c3687d94e93650b296d58f3581501"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.i686-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a1fb6950890e565db0a933394867ec4868e39271"
-llvm_version = "23"
+git-tree-sha1 = "ce3073afc518618048d88c2d56b40fdd603ddc96"
+llvm_version = "20"
 os = "windows"
 
     [[Clang.download]]
-    sha256 = "8929353c83ead04133d53d847611c03a94bd3505b54a5a0682e01b7a2a245863"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    sha256 = "45c30b134d753a8d488d30edfb6526ef5dc0296874f4f9a235e1463476d52f81"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.i686-w64-mingw32-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9a5c9d4436c3906631f02016f6478bdfcd1c0cd4"
+git-tree-sha1 = "47bc57fb81886a5774283c0543e0dcdc0ad6ae04"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "693a35ca8a80d3af17651427ddd0050cc50ba72b82c777599d39409a8b14d325"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "81de161e340601a6a221b73bbe5a21541b9b5d91d20259b0e02d628d8218c856"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.powerpc64le-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a0addc1cc2d316ff8b1521d2267f8ffc438fa6bf"
+git-tree-sha1 = "4a71e951a73020295682e12975f23da2121139cd"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "bf432f41fb52933297399f60a0653a55a9a9334eaf5ac038c431078d4d0b8d99"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "73607f2f6991ca717b86c14f3d724490b66f3728542df6bbf9a48c8c8c0999e2"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.riscv64-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "x86_64"
-git-tree-sha1 = "508d40cbbcd859bbcc5383f04d0be64e6b6279d6"
-llvm_version = "23"
+git-tree-sha1 = "8f1ca05780fa6228c9346f75b2ed51919759378c"
+llvm_version = "20"
 os = "macos"
 
     [[Clang.download]]
-    sha256 = "53355bf87cbacfb880726193b8d7b68132611a34fe64a781137498c76b1230cf"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-apple-darwin-llvm_version+23.tar.gz"
+    sha256 = "255af509874e3767846d8e52dc0adf2bce593c199bbd115ed261b77517213626"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-apple-darwin-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ae742921d4bfd87fd4d630ff34f937fb7d067fa5"
+git-tree-sha1 = "e1f0b2a8fb9f4e748e9dee10111df9ba65d1313a"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "f7d3f375eaf612e84187d6d2dcafd7107b0f59450d6339ede125d4c47fc45f2f"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "36bf40534dfa9ff3754f95826363d270b50995486d753eefb64c623cddba1a35"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-linux-gnu-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ae742921d4bfd87fd4d630ff34f937fb7d067fa5"
+git-tree-sha1 = "e1f0b2a8fb9f4e748e9dee10111df9ba65d1313a"
 libc = "glibc"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 sanitize = "memory"
 
     [[Clang.download]]
-    sha256 = "f7d3f375eaf612e84187d6d2dcafd7107b0f59450d6339ede125d4c47fc45f2f"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.tar.gz"
+    sha256 = "36bf40534dfa9ff3754f95826363d270b50995486d753eefb64c623cddba1a35"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5fe46de5b68439b4af02c955a684e7643f990567"
+git-tree-sha1 = "e691f0498bc0c2da65950289aa735779b6071a5b"
 libc = "musl"
-llvm_version = "23"
+llvm_version = "20"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "9ccef598cd163f92277eb488d1bab0b107aa878fedf2cd9ffc9333250d2727b7"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    sha256 = "f9bb769447d330f57f2ecfcfc681bdef05297c6b89805af16e192643d100521a"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-linux-musl-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "x86_64"
-git-tree-sha1 = "ee4617710903ae46260ac1e01d469bcc6c30038f"
-llvm_version = "23"
+git-tree-sha1 = "9a81c9c4ce8550a57cf1d9a9ed00c480b7fe73c3"
+llvm_version = "20"
 os = "freebsd"
 
     [[Clang.download]]
-    sha256 = "5bdb25c751def6bd5661e22ba88819e8050d5995e4da5937521f68d4c763947a"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.tar.gz"
+    sha256 = "14439d95b411067e8885bd7cfcef69ca5bbed392914e5a5cfd0751c0642634b1"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-unknown-freebsd-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "89ab65148320023da8aac04b0e2ded07a1e11213"
-llvm_version = "23"
+git-tree-sha1 = "9abd4c9be7a1049aebe295d30bd4e8a9961c41b0"
+llvm_version = "20"
 os = "windows"
 
     [[Clang.download]]
-    sha256 = "0d160e165c842c91e43007d8a4635016fb2316c27d3abcad04e2e345cb2f7e61"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    sha256 = "afe0bde47fb8b1574583319d4fbfbf98f2ee911c4058ccce676e6fff1a0ef35f"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-w64-mingw32-cxx11-llvm_version+20.tar.gz"
 [[Clang]]
 arch = "aarch64"
-git-tree-sha1 = "7c7e965ba91ec1e4b1495b271bfe2c3e1f772516"
-llvm_version = "23.asserts"
+git-tree-sha1 = "0f620133eba2492d0c844b2922de3f27ab6c416c"
+llvm_version = "20.asserts"
 os = "macos"
 
     [[Clang.download]]
-    sha256 = "d94389f3a24003f408dd3ca1121805293e4df54332363a7da9549566a849e636"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.aarch64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    sha256 = "345c0778a7bd1128e736c7db76798461abada3e59a9b1e9d00dfb927064d9c17"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.aarch64-apple-darwin-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "dac9c932bd99279825acc88f6b02587f60160d3f"
+git-tree-sha1 = "f9b46720e676dc201f8a3840168da85a670c33b4"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "dab6eab6e4037ef74d61dcd576b0ebaafe210a5f33b8786169db32ed020b7c08"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "24a7906861ebb2daa9c1ee4fa64d2d01dd7e6056f3af45464fb47f4ecddd3736"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.aarch64-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "aea2ec37a7c9707a0e0fa669d7454c4bc5f024d8"
+git-tree-sha1 = "d7829b95dfa653be1169eed95deb2ddba0caefef"
 libc = "musl"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "a3f9db85141a3be90934dc087e0cef8ef4785599849238732a4fd39532aff1d2"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "4b2608f3e85f78bca630f269fba701cb86154b758618fc95d1a961fe81f1696b"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.aarch64-linux-musl-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "aarch64"
-git-tree-sha1 = "e6345fcdc32bf60e34599eb2d1f68095d334491b"
-llvm_version = "23.asserts"
+git-tree-sha1 = "f4a037596bbfd206437883a1c5262dcf16519f2e"
+llvm_version = "20.asserts"
 os = "freebsd"
 
     [[Clang.download]]
-    sha256 = "7bbdfe6314765c08cf66cde7df571fa746025b61b357ad5e53a499c8b479c3f5"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    sha256 = "6b763bc9ba5a504b53819cf94e684b1333967b1b59a84d6b1f65798abb31af46"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.aarch64-unknown-freebsd-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "49d8aff04b3cb53902af831168bf3b551d8e6a7f"
+git-tree-sha1 = "3605a223810fb5a3104d8de543b9c3f1f11cad97"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "730e04c313c1639140d6eae50606f1fde9e963c27669bc97c4cca9a048e45e5e"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "07cc9f31c4a726c9b0577f1bcfc5387ef181f8beb30f31fb4e1b789e287a775a"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.armv6l-linux-gnueabihf-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "200a3a60f73cab9689133fa67a3d8b2398bc4de2"
+git-tree-sha1 = "9c101d493b6b7ceb58ee1e093e72572fd1f8b731"
 libc = "musl"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "4fbec93ce2e8ec0137101690c0ae230e406e0b647d9963d6f1e742bd25063166"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "917c0b5de02bf130b6e1fb156d1b221528d4ca2bc4d0c7bc278e0784e0a74a29"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.armv6l-linux-musleabihf-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5265c722494e83574a92da1e1b82c6ff5a59efd9"
+git-tree-sha1 = "5d2ef687019429a13a6cf7c6aeded102952e8367"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "aeeeaebbada9becf01fe7d86760f7628721fe6c29af8f977a6025fab604dc559"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "e65c62b9407fc126d1e4e92d73e6bda48cee7befef832f0813baa2ccf0eb8f54"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.armv7l-linux-gnueabihf-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "affc8a644b53dc90716e067be9b1351836da1f0b"
+git-tree-sha1 = "5922243f256f6a6f5876937ebef268d870980b01"
 libc = "musl"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "8ea9ac2087b846ee5dcb8e187357e8b46689c15c1695a33adc269bcc7ede3136"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "e02483bac544c1f03b47a269e2ac8118ae87ef77075afd0a564e4cb1065c2abc"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.armv7l-linux-musleabihf-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "36d9e736e0da1b5ecbe1c27a98d4da5d358667ed"
+git-tree-sha1 = "b7057f9afc4c91b4822bf13a1429e95b3d3cab87"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "934d0bf097e1beface26146b1c2d4c469812851ec9e98635354f4093ef3bba3e"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "7d10d753d100955002388b11184eaebc14b4184a20b5271319c1f8b20b64cd13"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.i686-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3d39438631ce86f508d2a24a87449e668ee4be2c"
-llvm_version = "23.asserts"
+git-tree-sha1 = "bde36dc4d3d5a3aa3a48b0b5d7d14e104d7dd014"
+llvm_version = "20.asserts"
 os = "windows"
 
     [[Clang.download]]
-    sha256 = "888860360d467019498ab52dccad6bcefcf3746aacdce63ac08061cb3ea104b3"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "5e17976674ec91404ae765c403207217cf742f3850ecaa572608ecacb5d67019"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.i686-w64-mingw32-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "80a4847fecf77050bbecb14b8a6315ac6ac67c08"
+git-tree-sha1 = "c855a6fcf14ef3005be76b94e5d3871c75fe305d"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "9ae0ac76f4ef8620069da5792788e76c2e0ca0d9ce88be17b65be26089bce217"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "c6dbe889bbe7ec5f42e8422d935ecb92eab1a7a0cb25d3e34cd7e3f94133503e"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.powerpc64le-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9770d5f93de4bcd729108cf58b2c9a167d5ff8fc"
+git-tree-sha1 = "d49d5a29140e39c422c6cea9a25bed413b805c36"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "4b4fc30e8731af49423ef7b217bcee922e68582e3317f048ce7b9bf37c0ceb84"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "d83f376bc5f096cc8699122fff65882feb8c0eb3ed72f02a90140190a5804c37"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.riscv64-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "x86_64"
-git-tree-sha1 = "b6fe775820dfd8b1d806fcf53420976282d6584b"
-llvm_version = "23.asserts"
+git-tree-sha1 = "9ffd9d56662d8bbc9eb7db8d9fceac05f01bdabf"
+llvm_version = "20.asserts"
 os = "macos"
 
     [[Clang.download]]
-    sha256 = "a74f21d6ad7d97a2c194aa6aa5a6160eddc25b743e1843e5d56f3865e7c166b6"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    sha256 = "d85c2fff6393a834f514828de9104057f11219f67ccdff95a1dd439bc66a933e"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-apple-darwin-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0e8bf3e7b08299e8ee3280ad99f7a97196cc367f"
+git-tree-sha1 = "039a1cdc526782eae5cd52c9d71883c66af9ff62"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "8740b4d47aed6a019c3788017be25b6e581dd6fbde79c35691aa2f9ae88cba9e"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "af12ca87942735fbb1a9c835eb13d5233f882765e7cdbcb3c2e4f22029f94e6b"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-linux-gnu-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0e8bf3e7b08299e8ee3280ad99f7a97196cc367f"
+git-tree-sha1 = "039a1cdc526782eae5cd52c9d71883c66af9ff62"
 libc = "glibc"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 sanitize = "memory"
 
     [[Clang.download]]
-    sha256 = "8740b4d47aed6a019c3788017be25b6e581dd6fbde79c35691aa2f9ae88cba9e"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.asserts.tar.gz"
+    sha256 = "af12ca87942735fbb1a9c835eb13d5233f882765e7cdbcb3c2e4f22029f94e6b"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "263b1ea8bb44bcf78e1f4275a2d2f256f2c55287"
+git-tree-sha1 = "e42ac65858638478985d2576ea48f0dc5377d593"
 libc = "musl"
-llvm_version = "23.asserts"
+llvm_version = "20.asserts"
 os = "linux"
 
     [[Clang.download]]
-    sha256 = "abd6d657e490b4b7221526ed9eb7d2af889cd852ba8641f69f1f863389680a51"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "533d87a7f970f6c5cf01e78ebdac99565614c2cdad0ab11c620ebb0c74868b8e"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-linux-musl-cxx11-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "x86_64"
-git-tree-sha1 = "d78e4bd75aef5e7345c45e474b1b93b2d5bf37bd"
-llvm_version = "23.asserts"
+git-tree-sha1 = "205a803d58f313065cb9f3f861d550ce76bae6a8"
+llvm_version = "20.asserts"
 os = "freebsd"
 
     [[Clang.download]]
-    sha256 = "190b2482222510210cf78a0d3be45596b5146c7ba484c2e27ab4c96f2676580d"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    sha256 = "5f6e42ed48589a0e4729d58847db96b246d4932774f25afad5a775c02425aaf5"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-unknown-freebsd-llvm_version+20.asserts.tar.gz"
 [[Clang]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "66d7986fc05bdec138d582b599a6829500277b3f"
-llvm_version = "23.asserts"
+git-tree-sha1 = "6e3f607b77669af3eeea480b0ff69529a4ff235c"
+llvm_version = "20.asserts"
 os = "windows"
 
     [[Clang.download]]
-    sha256 = "8debcf9ed66d6fb58a64bcecdd060e3981279d8949f979833f7d29644aec5d53"
-    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v23.1.4+2/Clang.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "e95bb4e80c1c036f45b94c5d934291c9baa1dd043aec01ae9d35d22669d604d3"
+    url = "https://github.com/JuliaBinaryWrappers/Clang_jll.jl/releases/download/Clang-v20.1.8+3/Clang.v20.1.8.x86_64-w64-mingw32-cxx11-llvm_version+20.asserts.tar.gz"
